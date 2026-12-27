@@ -1,0 +1,13 @@
+{
+  "name": "nt6bridge-console",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Win10 NT6Bridge Server: TLS 1.3 mutual authentication, pairing, device registry",
+  "type": "module",
+  "bin": {
+    "nt6bridge-console": "src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

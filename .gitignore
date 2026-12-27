@@ -1,0 +1,16 @@
+# Build outputs and downloaded tools
+/build/
+/tools/
+/debug/
+/downloads/
+node_modules/
+
+# Console certificate, keys and paired devices (DPAPI-protected, never commit)
+/state/
+
+# Local
+*.pem
+*.key
+*.log
+*.zip
+*.tar.gz
