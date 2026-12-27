@@ -1,0 +1,20 @@
+{
+  "name": "nt6bridge-mcp",
+  "version": "0.2.1",
+  "private": true,
+  "description": "NT6Bridge MCP bridge: device/session tools over the local named pipe",
+  "type": "module",
+  "bin": {
+    "nt6bridge-mcp": "src/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0"
+  }
+}

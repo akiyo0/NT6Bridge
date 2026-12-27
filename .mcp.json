@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nt6bridge": {
+      "command": "cmd",
+      "args": ["/c", ".\\server\\mcp\\run.cmd"]
+    }
+  }
+}
